@@ -1,0 +1,6 @@
+.env
+credentials_google.json
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
